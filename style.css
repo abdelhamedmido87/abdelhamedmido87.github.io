@@ -69,3 +69,23 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .fig figcaption{font-size:.8rem;color:var(--mut);padding:6px 12px}
 .card.tile .tt{display:block;width:100%;height:auto;aspect-ratio:16/9;object-fit:cover;border-radius:12px;margin-bottom:10px;background:#e6ede9}
 .card .fig{margin:8px 0}
+
+/* v6 distinctive touches */
+.ph.empty{background:linear-gradient(135deg,var(--acc3),var(--acc) 60%,#1b9a72);position:relative;overflow:hidden}
+.ph.empty::before{content:"";position:absolute;inset:auto -30px -50px auto;width:160px;height:160px;border-radius:50%;background:rgba(245,181,61,.35)}
+.ph.empty span{position:relative;color:#fff;font-weight:800;font-size:1.5rem;letter-spacing:.02em;text-shadow:0 2px 12px rgba(0,0,0,.25)}
+.fig.narrow{max-width:300px;margin-inline:auto}.fig.narrow img{max-height:420px;object-fit:contain;background:#f1f5f3}
+.hero.home{position:relative;overflow:hidden}.hero.home::after{content:"";position:absolute;inset-inline-start:-60px;bottom:-80px;width:240px;height:240px;border-radius:50%;border:34px solid rgba(255,255,255,.08)}
+.top nav a{transition:background .15s,color .15s}
+.card.tile h3{font-weight:800}
+@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+main>*{animation:rise .45s ease both}
+@media(prefers-reduced-motion:reduce){main>*{animation:none}}
+@media(prefers-color-scheme:dark){:root{--bg:#0d1512;--ink:#e8f0ec;--mut:#9db0a7;--line:#25352e;--acc:#2bb98b;--acc2:#143428;--acc3:#0a5a42;--card:#14211c}
+.top{background:rgba(13,21,18,.9)}.top nav a[aria-current=page]{background:var(--acc);color:#04130d}
+.chip,.btn,.sbox input,.use a,.how div,.fig,.links a{background:var(--card);color:var(--ink);border-color:var(--line)}
+.links a:first-child{background:#ff9900;color:#1b1200}
+.ph{background:#1a2a24}.hero:not(.home){background:#2a2410;border-color:#5b4c1c}
+.hero.home .links a{color:#04130d}.hero.home .links a:first-child{color:#201600}
+footer{background:#08100d}.tile .ic,.use .ic{background:var(--acc2)}a{color:#5fd6ad}.chip.on{background:var(--acc);color:#04130d}
+.tt{background:#1a2a24!important}}
