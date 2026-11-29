@@ -89,3 +89,4 @@ main>*{animation:rise .45s ease both}
 .hero.home .links a{color:#04130d}.hero.home .links a:first-child{color:#201600}
 footer{background:#08100d}.tile .ic,.use .ic{background:var(--acc2)}a{color:#5fd6ad}.chip.on{background:var(--acc);color:#04130d}
 .tt{background:#1a2a24!important}}
+.wf{display:flex;flex-direction:column;gap:2px;margin:16px 0 0;padding:14px 18px;border-radius:16px;background:linear-gradient(90deg,#1a1a1a,#3a2a05);color:#fff;text-decoration:none;border:1px solid #f5b53d;box-shadow:var(--sh)}.wf span{color:#f5d58a;font-size:.92rem}.wf:hover{transform:translateY(-2px)}
