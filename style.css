@@ -39,9 +39,9 @@ body{background:var(--bg);font-size:16.5px;line-height:1.8}
 main{max-width:1040px;padding:18px 16px}
 h1{font-size:clamp(1.6rem,5vw,2.4rem);letter-spacing:-.01em}
 h2{border:0;padding:0;margin:2.2rem 0 .8rem;font-size:1.4rem;position:relative}h2::after{content:"";display:block;width:44px;height:4px;border-radius:4px;background:var(--gold);margin-top:6px}
-.hero{background:radial-gradient(circle at 15% 10%,rgba(245,181,61,.35),transparent 45%),linear-gradient(135deg,var(--acc3),var(--acc));color:#fff;border:0;border-radius:22px;padding:28px 22px;box-shadow:var(--sh)}
-.hero h1{color:#fff;margin-top:0}.hero p{max-width:640px;font-size:1.05rem;opacity:.95}
-.hero .links a{font-weight:700;padding:11px 20px;border-radius:12px;border:0;background:#fff;color:var(--acc3)}.hero .links a:first-child{background:var(--gold);color:#201600}
+.hero.home{background:radial-gradient(circle at 15% 10%,rgba(245,181,61,.35),transparent 45%),linear-gradient(135deg,var(--acc3),var(--acc));color:#fff;border:0;border-radius:22px;padding:28px 22px;box-shadow:var(--sh)}
+.hero.home h1{color:#fff;margin-top:0}.hero.home p{max-width:640px;font-size:1.05rem}
+.hero.home .links a{font-weight:700;padding:11px 20px;border-radius:12px;border:0;background:#fff;color:var(--acc3)}.hero.home .links a:first-child{background:var(--gold);color:#201600}
 .stats{display:flex;flex-wrap:wrap;gap:10px;margin-top:16px}.stats span{background:rgba(255,255,255,.16);border-radius:99px;padding:4px 14px;font-size:.92rem}
 .card{border-radius:18px;box-shadow:var(--sh);transition:transform .15s,border-color .15s}
 .tile{display:block;padding:18px}.tile:hover{transform:translateY(-3px);border-color:var(--acc)}
@@ -62,3 +62,5 @@ footer{background:#0f1c17;color:#b9c8c1;border:0}footer a{color:#fff}
 a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
 @media(min-width:760px){main{padding:26px 22px}.hero{padding:44px 40px}}
 @media(prefers-reduced-motion:reduce){*{transition:none!important}}
+
+.hero:not(.home){background:#fff8e6;border:1px solid #f0d58a;border-radius:16px;padding:14px 16px;color:var(--ink)}
