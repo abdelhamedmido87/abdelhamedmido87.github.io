@@ -78,7 +78,7 @@ a:focus-visible,button:focus-visible,input:focus-visible{outline:3px solid var(-
 .hero.home{position:relative;overflow:hidden}.hero.home::after{content:"";position:absolute;inset-inline-start:-60px;bottom:-80px;width:240px;height:240px;border-radius:50%;border:34px solid rgba(255,255,255,.08)}
 .top nav a{transition:background .15s,color .15s}
 .card.tile h3{font-weight:800}
-@keyframes rise{from{opacity:0;transform:translateY(10px)}to{opacity:1;transform:none}}
+@keyframes rise{from{transform:translateY(8px)}to{transform:none}}
 main>*{animation:rise .45s ease both}
 @media(prefers-reduced-motion:reduce){main>*{animation:none}}
 @media(prefers-color-scheme:dark){:root{--bg:#0d1512;--ink:#e8f0ec;--mut:#9db0a7;--line:#25352e;--acc:#2bb98b;--acc2:#143428;--acc3:#0a5a42;--card:#14211c}
