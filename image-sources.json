@@ -1,0 +1,62 @@
+[
+ {
+  "file": "img-official-y05.jpg",
+  "model": "Vivo Y05",
+  "brand": "Vivo",
+  "source_page": "https://www.vivo.com/in/products/param/y05",
+  "image_url": "https://in-exstatic-vivofs.vivo.com/gdHFRinHEMrj3yPG/1775131078787/e5d52eded32fb2d8c4ab5bf2435c73dd.png",
+  "pixels": "640x640",
+  "retrieved": "2026-12-07",
+  "note": "official product image from the manufacturer product page"
+ },
+ {
+  "file": "img-official-ra7p.jpg",
+  "model": "Redmi A7 Pro",
+  "brand": "Xiaomi",
+  "source_page": "https://www.mi.com/global/product/redmi-a7-pro/specs/",
+  "image_url": "https://i02.appmifile.com/931_operatorx_operatorx_xm/20/03/2026/6095e6f99d56cc8ee82bff633db3d235.png",
+  "pixels": "1600x1600",
+  "retrieved": "2026-12-07",
+  "note": "official product image from the manufacturer product page"
+ },
+ {
+  "file": "img-official-x7e.jpg",
+  "model": "Honor X7E",
+  "brand": "Honor",
+  "source_page": "https://www.honor.com/global/phones/honor-x7e/spec/",
+  "image_url": "https://www.honor.com/content/dam/honor/common/product-list/product-series/honor-x7e/honor-x7e-orange-list.png",
+  "pixels": "500x500",
+  "retrieved": "2026-12-07",
+  "note": "official product image from the manufacturer product page"
+ },
+ {
+  "file": "img-official-c85.jpg",
+  "model": "Realme C85",
+  "brand": "Realme",
+  "source_page": "https://www.realme.com/eg/realme-c85/specs",
+  "image_url": "https://image01.realme.net/general/20260928/179058562656509643ad64b2440aa9469719407d73518.png",
+  "pixels": "1440x1440",
+  "retrieved": "2026-12-07",
+  "note": "official product image from the manufacturer product page"
+ },
+ {
+  "file": "img-official-n14.jpg",
+  "model": "Redmi Note 14 Pro 4G",
+  "brand": "Xiaomi",
+  "source_page": "https://www.mi.com/global/product/redmi-note-14-pro/specs/",
+  "image_url": "https://i02.appmifile.com/145_operatorx_operatorx_opx/10/01/2025/b381ab467340baace69840496f8cdfd3.png",
+  "pixels": "1600x1600",
+  "retrieved": "2026-12-07",
+  "note": "official product image from the manufacturer product page"
+ },
+ {
+  "file": "img-official-rn15p.jpg",
+  "model": "Redmi Note 15 Pro 5G",
+  "brand": "Xiaomi",
+  "source_page": "https://www.mi.com/global/product/redmi-note-15-pro-5g/specs/",
+  "image_url": "https://i02.appmifile.com/223_operatorx_operatorx_opx/08/01/2026/4c093687512b2acfcdecca0f41d6c81c.png",
+  "pixels": "1600x1600",
+  "retrieved": "2026-12-07",
+  "note": "official product image from the manufacturer product page"
+ }
+]
