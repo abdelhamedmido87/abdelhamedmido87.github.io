@@ -168,3 +168,4 @@ footer{background:#08100d}.tile .ic,.use .ic{background:var(--acc2)}a{color:#5fd
 .pcard .ph.empty span{color:#fff}
 .v8 .toolbar{top:96px}
 @media(max-width:600px){.v8 .toolbar{top:0;position:sticky}}
+@media(max-width:600px){.v8 .toolbar{position:static}.v8 .top{position:static}}
