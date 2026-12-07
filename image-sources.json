@@ -276,5 +276,17 @@
   "license": "official manufacturer product image",
   "credit": "Samsung",
   "kind": "product"
+ },
+ {
+  "file": "img-official-honor-magic-8-pro.jpg",
+  "model": "Honor Magic 8 Pro",
+  "brand": "Honor",
+  "source_page": "https://www.honor.com/global/phones/honor-magic8-pro/",
+  "image_url": "https://www.honor.com/content/dam/honor/common/product-list/product-series/honor-magic8-pro/magic8-pro-list-gold.png",
+  "pixels": "800x800",
+  "retrieved": "2026-12-07",
+  "license": "official manufacturer product image",
+  "credit": "Honor",
+  "kind": "product"
  }
 ]
