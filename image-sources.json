@@ -288,5 +288,77 @@
   "license": "official manufacturer product image",
   "credit": "Honor",
   "kind": "product"
+ },
+ {
+  "file": "img-official-samsung-galaxy-a08.jpg",
+  "model": "Galaxy A08",
+  "brand": "Samsung",
+  "source_page": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a08-dark-blue-128gb-sm-a085fdbhegy/",
+  "image_url": "https://images.samsung.com/is/image/samsung/p6pim/eg/sm-a085fdbhegy/gallery/eg-galaxy-a08-sm-a085-sm-a085fdbhegy-thumb-554520600?$Q90_684_684_F_PNG$",
+  "pixels": "800x800",
+  "retrieved": "2026-12-07",
+  "license": "official manufacturer product image",
+  "credit": "Samsung",
+  "kind": "product"
+ },
+ {
+  "file": "img-official-samsung-galaxy-a27-5g.jpg",
+  "model": "Galaxy A27 5G",
+  "brand": "Samsung",
+  "source_page": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a27-5g-black-256gb-sm-a276bzkjmea/",
+  "image_url": "https://images.samsung.com/is/image/samsung/p6pim/eg/sm-a276bzkjmea/gallery/eg-galaxy-a27-5g-sm-a276-sm-a276bzkjmea-thumb-553813160?$Q90_684_684_F_PNG$",
+  "pixels": "800x800",
+  "retrieved": "2026-12-07",
+  "license": "official manufacturer product image",
+  "credit": "Samsung",
+  "kind": "product"
+ },
+ {
+  "file": "img-official-samsung-galaxy-s26-fe.jpg",
+  "model": "Galaxy S26 FE",
+  "brand": "Samsung",
+  "source_page": "https://www.samsung.com/eg/smartphones/galaxy-s/galaxy-s26-fe-pistachio-256gb-sm-s741blggegy/",
+  "image_url": "https://images.samsung.com/is/image/samsung/p6pim/eg/sm-s741blggegy/gallery/eg-galaxy-s26-fe-sm-s741-605965-sm-s741blggegy-thumb-554537025?$Q90_684_684_F_PNG$",
+  "pixels": "800x800",
+  "retrieved": "2026-12-07",
+  "license": "official manufacturer product image",
+  "credit": "Samsung",
+  "kind": "product"
+ },
+ {
+  "file": "img-official-samsung-galaxy-a17-5g.jpg",
+  "model": "Galaxy A17 5G",
+  "brand": "Samsung",
+  "source_page": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a17-5g-gray-256gb-sm-a176bzagmea/",
+  "image_url": "https://images.samsung.com/is/image/samsung/p6pim/eg/sm-a176bzagmea/gallery/eg-galaxy-a17-5g-sm-a176-sm-a176bzagmea-thumb-551025352?$Q90_684_684_F_PNG$",
+  "pixels": "800x800",
+  "retrieved": "2026-12-07",
+  "license": "official manufacturer product image",
+  "credit": "Samsung",
+  "kind": "product"
+ },
+ {
+  "file": "img-official-samsung-galaxy-a37-5g.jpg",
+  "model": "Galaxy A37 5G",
+  "brand": "Samsung",
+  "source_page": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a37-5g-awesome-white-256gb-sm-a376bzwwmea/",
+  "image_url": "https://images.samsung.com/is/image/samsung/p6pim/eg/sm-a376bzwwmea/gallery/eg-galaxy-a37-5g-sm-a376-sm-a376bzwwmea-thumb-552261057?$Q90_684_684_F_PNG$",
+  "pixels": "800x800",
+  "retrieved": "2026-12-07",
+  "license": "official manufacturer product image",
+  "credit": "Samsung",
+  "kind": "product"
+ },
+ {
+  "file": "img-official-samsung-galaxy-a57-5g.jpg",
+  "model": "Galaxy A57 5G",
+  "brand": "Samsung",
+  "source_page": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a57-5g-awesome-icyblue-512gb-sm-a576blbwmea/",
+  "image_url": "https://images.samsung.com/is/image/samsung/p6pim/eg/sm-a576blbwmea/gallery/eg-galaxy-a57-5g-sm-a576-sm-a576blbwmea-thumb-552260554?$Q90_684_684_F_PNG$",
+  "pixels": "800x800",
+  "retrieved": "2026-12-07",
+  "license": "official manufacturer product image",
+  "credit": "Samsung",
+  "kind": "product"
  }
 ]
