@@ -254,18 +254,6 @@
   "kind": "product"
  },
  {
-  "file": "img-official-honor-x6e.jpg",
-  "model": "Honor X6E",
-  "brand": "Honor",
-  "source_page": "https://www.honor.com/global/phones/honor-x6e/",
-  "image_url": "https://www.honor.com/content/dam/honor/common/products/smartphone/honor-x6e/honor-x6e-share-img.jpg",
-  "pixels": "800x800",
-  "retrieved": "2026-12-07",
-  "license": "official manufacturer product image",
-  "credit": "Honor",
-  "kind": "product"
- },
- {
   "file": "img-official-honor-x9d-5g.jpg",
   "model": "Honor X9d 5G",
   "brand": "Honor",
