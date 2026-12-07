@@ -1243,7 +1243,7 @@
    rowsHtml+='<tr><th scope="row">'+d.l+'</th>'+els.map(function(c,ix){return '<td'+(ix===bi?' class="best"':'')+'>'+txts[ix]+(ix===bi?' <span class="tick">✔</span>':'')+'</td>'}).join('')+'</tr>';
   });
   var sameHtml=same.length?'<tr class="samerow"><th scope="row">متطابق</th><td colspan="'+els.length+'">'+same.join(' · ')+'</td></tr>':'';
-  table.innerHTML=head+'<tbody>'+rowsHtml+sameHtml+'</tbody>';
+  table.innerHTML=head+'<tbody>'+rowsHtml+sameHtml+'</tbody>';wrap.hidden=false;
   wrap.scrollIntoView({behavior:'smooth',block:'start'});
  });
  // site search
