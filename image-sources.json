@@ -168,5 +168,41 @@
   "retrieved": "2026-12-07",
   "kind": "brand_logo",
   "brand": "Huawei"
+ },
+ {
+  "file": "img-official-honor-x8d.jpg",
+  "model": "Honor X8d",
+  "brand": "Honor",
+  "source_page": "https://www.honor.com/global/phones/honor-x8d/",
+  "image_url": "https://www.honor.com/content/dam/honor/common/product-list/product-series/honor-x8d/honor-x8d-blue-liat.png",
+  "pixels": "800x800",
+  "retrieved": "2026-12-07",
+  "license": "official manufacturer product image",
+  "credit": "Honor",
+  "kind": "product"
+ },
+ {
+  "file": "img-official-honor-600-pro.jpg",
+  "model": "Honor 600 Pro",
+  "brand": "Honor",
+  "source_page": "https://www.honor.com/global/phones/honor-600-pro/",
+  "image_url": "https://www.honor.com/content/dam/honor/common/products/honor-600-pro/product/share.jpg",
+  "pixels": "800x800",
+  "retrieved": "2026-12-07",
+  "license": "official manufacturer product image",
+  "credit": "Honor",
+  "kind": "product"
+ },
+ {
+  "file": "img-official-honor-magic-v5.jpg",
+  "model": "Honor Magic V5",
+  "brand": "Honor",
+  "source_page": "https://www.honor.com/global/phones/honor-magic-v5/",
+  "image_url": "https://www.honor.com/content/dam/honor/common/products/smartphone/honor-magic-v5/product/share.jpg",
+  "pixels": "800x800",
+  "retrieved": "2026-12-07",
+  "license": "official manufacturer product image",
+  "credit": "Honor",
+  "kind": "product"
  }
 ]
