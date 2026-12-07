@@ -264,5 +264,17 @@
   "license": "official manufacturer product image",
   "credit": "Honor",
   "kind": "product"
+ },
+ {
+  "file": "img-official-samsung-galaxy-a18.png",
+  "model": "Galaxy A18",
+  "brand": "Samsung",
+  "source_page": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a18-light-blue-128gb-sm-a185glbkegy/",
+  "image_url": "https://images.samsung.com/is/image/samsung/p6pim/eg/sm-a185glbkegy/gallery/eg-galaxy-a18-sm-a185-sm-a185glbkegy-thumb-554925709",
+  "pixels": "800x800",
+  "retrieved": "2026-12-07",
+  "license": "official manufacturer product image",
+  "credit": "Samsung",
+  "kind": "product"
  }
 ]
