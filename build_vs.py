@@ -4,7 +4,7 @@ h=open('phones.html',encoding='utf-8').read()
 head=h[:h.find('<main>')]
 body_open=re.search(r'<body class="v8">',head).end()
 header=head[body_open:]
-VSSTYLE='<style>.vswrap{overflow-x:auto;margin:1rem 0}table.vs{width:100%;border-collapse:collapse;background:#fff;border:1px solid #dfe5e2;border-radius:12px;overflow:hidden;font-size:.95rem}table.vs th,table.vs td{padding:10px 12px;border-bottom:1px solid #eef1ef;text-align:start;vertical-align:top}table.vs thead th{background:#f6f8f7;font-size:.9rem;color:#3d4a44}table.vs tbody th{font-weight:600;color:#3d4a44;width:26%}.vswrap a.buy,a.buy,a.buy.q{display:inline-block;background:#fff;color:#137a3f;border:1px solid #dfe5e2;border-radius:10px;padding:9px 14px;font-weight:600;text-decoration:none;font-size:.9rem;box-shadow:none;margin:4px 0}.vswrap a.buy:hover,a.buy:hover,a.buy.q:hover{background:#f3f7f5}ul.vslist{margin:.6rem 0;padding-inline-start:1.2rem;line-height:1.9}ul.vslist li{margin:.2rem 0}table.vs td.best{background:#eaf7ef;font-weight:700}table.vs .tick{color:#137a3f}table.vs tr.samerow td{color:#7b8580;font-size:.86rem}@media(prefers-color-scheme:dark){table.vs{background:#101b17;border-color:#22322c}table.vs th,table.vs td{border-color:#22322c}table.vs thead th{background:#16241f;color:#cfd8d4}table.vs tbody th{color:#cfd8d4}table.vs td.best{background:#17352a}}</style>'
+VSSTYLE='<style>.vswrap{overflow-x:auto;margin:1rem 0}table.vs{width:100%;border-collapse:collapse;background:#fff;border:1px solid #dfe5e2;border-radius:12px;overflow:hidden;font-size:.95rem}table.vs th,table.vs td{padding:10px 12px;border-bottom:1px solid #eef1ef;text-align:start;vertical-align:top}table.vs thead th{background:#f6f8f7;font-size:.9rem;color:#3d4a44}table.vs tbody th{font-weight:600;color:#3d4a44;width:26%}.vswrap a.buy,a.buy,a.buy.q{display:inline-block;background:#fff;color:#137a3f;border:1px solid #dfe5e2;border-radius:10px;padding:9px 14px;font-weight:600;text-decoration:none;font-size:.9rem;box-shadow:none;margin:4px 0}.vswrap a.buy:hover,a.buy:hover,a.buy.q:hover{background:#f3f7f5}h1.vsh1{display:block;margin:.2rem 0 1rem}h1.vsh1 .h1a{display:block;font-size:1.6rem;line-height:1.5}h1.vsh1 .h1b{display:block;direction:ltr;text-align:right;unicode-bidi:isolate;font-size:1.12rem;font-weight:700;color:#3d4a44;margin-top:4px}@media(max-width:600px){h1.vsh1 .h1a{font-size:1.35rem}h1.vsh1 .h1b{font-size:1rem}}.hero.disc{margin:1rem 0}ul.vslist{margin:.6rem 0;padding-inline-start:1.2rem;line-height:1.9}ul.vslist li{margin:.2rem 0}table.vs td.best{background:#eaf7ef;font-weight:700}table.vs .tick{color:#137a3f}table.vs tr.samerow td{color:#7b8580;font-size:.86rem}@media(prefers-color-scheme:dark){table.vs{background:#101b17;border-color:#22322c}table.vs th,table.vs td{border-color:#22322c}table.vs thead th{background:#16241f;color:#cfd8d4}table.vs tbody th{color:#cfd8d4}table.vs td.best{background:#17352a}}</style>'
 footer='<footer><p>المواصفات منقولة من صفحات الشركات المصنّعة وجداول المنتجات وقد تتغير، راجع صفحة المنتج قبل الشراء.</p><p><a href="affiliate-disclosure.html">إفصاح الروابط</a> · <a href="privacy.html">الخصوصية</a> · <a href="credits.html">مصادر الصور</a> · <a href="contact.html">تواصل معنا</a> · <a href="methodology.html">طريقتنا ومصادرنا</a></p><p>© 2026 تك بالجنيه</p></footer></body></html>'
 devs=json.load(open('/tmp/devs.json',encoding='utf-8'))
 
@@ -123,10 +123,10 @@ for a,b in chosen:
     title='الفرق بين %s و %s | تك بالجنيه'%(dn(a),dn(b))
     desc='فروق المواصفات بين %s و%s من غير أسعار: الشاشة والبطارية والكاميرا والمعالج.'%(dn(a),dn(b))
     body='<main>\n'
-    body+='<h1>الفرق بين %s و %s</h1>\n'%(html.escape(dn(a)),html.escape(dn(b)))
+    body+='<h1 class="vsh1"><span class="h1a">الفرق بين</span><span class="h1b" dir="ltr">%s</span><span class="h1b" dir="ltr">%s</span></h1>\n'%(html.escape(dn(a)),html.escape(dn(b)))
     body+='<p class="lead">مقارنة بين %s و%s من كتالوجنا. الفروق الحقيقية بينهم تحت، من غير أسعار.</p>\n'%(
         html.escape(dn(a)),html.escape(dn(b)))
-    body+='<div class="hero disc"><p><strong>إفصاح:</strong> أزرار «دوّر على Amazon.eg» في الصفحة دي روابط شراكة (Amazon.eg Associates). لو اشتريت من خلالها ممكن نكسب عمولة من أمازون من غير ما السعر عندك يزيد. بصفتنا شركاء في برنامج أمازون أسوشيتس، بنكسب عمولة من المشتريات المؤهلة.</p><p class="meta" dir="ltr">As an Amazon Associate we earn from qualifying purchases.</p></div>\n'
+    DISC='<div class="hero disc"><p><strong>إفصاح:</strong> أزرار «دوّر على Amazon.eg» في الصفحة دي روابط شراكة (Amazon.eg Associates). لو اشتريت من خلالها ممكن نكسب عمولة من أمازون من غير ما السعر عندك يزيد. بصفتنا شركاء في برنامج أمازون أسوشيتس، بنكسب عمولة من المشتريات المؤهلة.</p><p class="meta" dir="ltr">As an Amazon Associate we earn from qualifying purchases.</p></div>\n'
     body+='<h2>الخلاصة</h2>\n<ul class="vslist">'+''.join('<li>%s</li>'%html.escape(x) for x in summary(a,b,rows))+'</ul>\n'
     body+='<h2>الفروق</h2>\n<div class="vswrap"><table class="vs"><thead><tr><th>المواصفة</th><th>%s</th><th>%s</th></tr></thead><tbody>\n'%(html.escape(dn(a)),html.escape(dn(b)))
     if not rows:
@@ -147,6 +147,7 @@ for a,b in chosen:
     body+='</div>\n'
     body+='<p><a href="phones.html#%s">كارت %s في الكتالوج</a> · <a href="phones.html#%s">كارت %s</a> · <a href="phones.html">المقارنة الكاملة لكل الموبايلات</a></p>\n'%(
         a['id'],html.escape(dn(a)),b['id'],html.escape(dn(b)))
+    body+=DISC+'\n'
     body+='</main>\n'
     for nm in (dn(a),dn(b)):
         e=html.escape(nm)
