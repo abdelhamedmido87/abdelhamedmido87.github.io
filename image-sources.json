@@ -204,5 +204,53 @@
   "license": "official manufacturer product image",
   "credit": "Honor",
   "kind": "product"
+ },
+ {
+  "file": "img-official-oppo-a6.jpg",
+  "model": "Oppo A6",
+  "brand": "OPPO",
+  "source_page": "https://www.oppo.com/en/smartphones/series-a/a6/",
+  "image_url": "https://www.oppo.com/content/dam/oppo/common/mkt/v2-2/a6-series/b4/list-page/a6/480-600-gold.png",
+  "pixels": "800x800",
+  "retrieved": "2026-12-07",
+  "license": "official manufacturer product image",
+  "credit": "OPPO",
+  "kind": "product"
+ },
+ {
+  "file": "img-official-oppo-a7-pro-5g.jpg",
+  "model": "OPPO A7 Pro 5G",
+  "brand": "OPPO",
+  "source_page": "https://www.oppo.com/en/smartphones/series-a/a7-pro-5g/",
+  "image_url": "https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/oppo-a7-pro-serice-en/list-page/a7-pro/480-600-blue.png",
+  "pixels": "800x800",
+  "retrieved": "2026-12-07",
+  "license": "official manufacturer product image",
+  "credit": "OPPO",
+  "kind": "product"
+ },
+ {
+  "file": "img-official-oppo-find-x10-pro-max.jpg",
+  "model": "Oppo Find X10 Pro Max",
+  "brand": "OPPO",
+  "source_page": "https://www.oppo.com/en/smartphones/series-find-x/find-x10-pro-max/",
+  "image_url": "https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/find-x10-series-en/list-page/find-x10-pro-max/480-600-white.png",
+  "pixels": "800x800",
+  "retrieved": "2026-12-07",
+  "license": "official manufacturer product image",
+  "credit": "OPPO",
+  "kind": "product"
+ },
+ {
+  "file": "img-official-oppo-find-x10.jpg",
+  "model": "OPPO Find X10",
+  "brand": "OPPO",
+  "source_page": "https://www.oppo.com/en/smartphones/series-find-x/find-x10/",
+  "image_url": "https://www.oppo.com/content/dam/oppo_com/common/mkt/v2-2/find-x10-series-en/list-page/find-x10/480-600-blue.png",
+  "pixels": "800x800",
+  "retrieved": "2026-12-07",
+  "license": "official manufacturer product image",
+  "credit": "OPPO",
+  "kind": "product"
  }
 ]
