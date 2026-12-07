@@ -6,6 +6,40 @@
  .fcount.on{display:inline-flex}
  .toolbar:not(.fopen) #brands,.toolbar:not(.fopen) #quick{display:none}
 }
+
+.brandbar{display:grid;grid-template-columns:repeat(6,1fr);gap:8px;margin:16px 0 10px}
+.btile{display:flex;flex-direction:column;align-items:center;justify-content:center;gap:6px;height:76px;padding:8px 6px;background:#fff;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:#202124;font-size:.72rem;font-weight:600}
+.btile img{max-height:26px;max-width:88%;object-fit:contain}
+.btile:hover,.btile:focus-visible{border-color:var(--acc);box-shadow:0 1px 6px rgba(0,0,0,.06)}
+.btile.tx b{font-size:1rem;font-weight:800;letter-spacing:.02em;color:var(--c,#202124)}
+.catbar{display:grid;grid-template-columns:repeat(4,1fr);gap:8px;margin:0 0 16px}
+.cblock{display:flex;flex-direction:column;align-items:center;gap:2px;padding:12px 8px;background:#f7f8f7;border:1px solid var(--line);border-radius:12px;text-decoration:none;color:#202124;font:inherit;cursor:pointer}
+.cblock b{font-size:.95rem;font-weight:800}
+.cblock span{font-size:.72rem;color:var(--mut)}
+.cblock:hover,.cblock:focus-visible{background:#fff;border-color:var(--acc)}
+@media(max-width:900px) and (min-width:601px){.brandbar{grid-template-columns:repeat(4,1fr)}}
+@media(max-width:600px){.brandbar{grid-template-columns:repeat(3,1fr);gap:6px}.btile{height:66px;font-size:.68rem}.catbar{grid-template-columns:repeat(2,1fr)}}
+@media(min-width:1000px){.cards{grid-template-columns:repeat(4,1fr);gap:12px}.pcard .ph{height:240px}.pcard .ph.empty{height:170px}}
+@media(min-width:601px) and (max-width:999px){.cards{grid-template-columns:repeat(2,1fr)}}
+.pcard .ph img{padding:10px}
+
+.picker{margin:0 0 16px;padding:16px;background:#fff;border:1px solid var(--line);border-radius:16px}
+.picker h2{margin:0 0 4px;font-size:1.15rem}
+.pq{display:flex;align-items:center;justify-content:space-between;gap:10px;flex-wrap:wrap;margin:10px 0}
+.ql{min-width:82px;font-size:.86rem;font-weight:700;color:#3d4a44}
+.opts{display:flex;gap:6px;flex-wrap:wrap}
+.opt{padding:7px 12px;border:1px solid var(--line);background:#f7f8f7;border-radius:999px;font:inherit;font-size:.85rem;cursor:pointer;color:#202124}
+.opt.on{background:var(--acc);border-color:var(--acc);color:#fff;font-weight:700}
+.pgo{margin-top:6px;padding:11px 20px;border:0;border-radius:12px;background:var(--acc);color:#fff;font:inherit;font-weight:800;cursor:pointer}
+.pres{margin-top:14px;display:grid;grid-template-columns:repeat(3,1fr);gap:10px}
+.pres .rc{padding:12px;border:1px solid var(--line);border-radius:12px;background:#fbfcfb}
+.pres .rc h3{margin:0 0 4px;font-size:1rem}
+.pres .rc .why{font-size:.82rem;color:#3d4a44;margin:6px 0 0}
+.pres .rc .sp{font-size:.8rem;color:var(--mut);margin:4px 0 0}
+@media(max-width:700px){.pres{grid-template-columns:1fr}.ql{min-width:100%}}
+.cmptable td.best{background:#eaf7ef;font-weight:700}
+.cmptable .tick{color:#137a3f}
+.cmptable tr.samerow td{color:var(--mut);font-size:.86rem}
 </style></head><body class="v8"><header class="top">
 <div class="topbar"><a class="brand" href="index.html">تك بالجنيه</a>
 <button class="sopen" id="sopen" aria-expanded="false" aria-controls="sbar">🔍 بحث في الموقع</button></div>
@@ -23,6 +57,15 @@
 <li><a href="methodology.html">مصدر المواصفات وطريقة الشغل</a></li>
 </ul>
 <div class="hero disc"><p><strong>إفصاح:</strong> أزرار «دوّر على Amazon.eg» في الصفحة دي روابط شراكة (Amazon.eg Associates). لو اشتريت من خلالها ممكن نكسب عمولة من أمازون من غير ما السعر عندك يزيد. بصفتنا شركاء في برنامج أمازون أسوشيتس، بنكسب عمولة من المشتريات المؤهلة.</p><p class="meta" dir="ltr">As an Amazon Associate we earn from qualifying purchases.</p><p class="meta">إحنا مش بنعرض أسعار أمازون ولا محتوى منها. الروابط بتفتح نتايج بحث، والسعر والتوفر والنسخة بتتحدد على أمازون وقت ما تفتح.</p></div>
+<div class="brandbar" id="brandbar" aria-label="البراندات"><a class="btile" data-b="Samsung" href="#toolbar"><img src="logo-samsung.png" alt="Samsung" loading="lazy"><span>Samsung</span></a><a class="btile" data-b="Apple" href="#toolbar"><img src="logo-apple.png" alt="Apple" loading="lazy"><span>Apple</span></a><a class="btile" data-b="Xiaomi" href="#toolbar"><img src="logo-xiaomi.png" alt="Xiaomi" loading="lazy"><span>Xiaomi</span></a><a class="btile" data-b="Honor" href="#toolbar"><img src="logo-honor.png" alt="Honor" loading="lazy"><span>Honor</span></a><a class="btile" data-b="OPPO" href="#toolbar"><img src="logo-oppo.png" alt="OPPO" loading="lazy"><span>OPPO</span></a><a class="btile" data-b="Realme" href="#toolbar"><img src="logo-realme.png" alt="Realme" loading="lazy"><span>Realme</span></a><a class="btile" data-b="Vivo" href="#toolbar"><img src="logo-vivo.png" alt="Vivo" loading="lazy"><span>Vivo</span></a><a class="btile" data-b="Tecno" href="#toolbar"><img src="logo-tecno.png" alt="Tecno" loading="lazy"><span>Tecno</span></a><a class="btile" data-b="Infinix" href="#toolbar"><img src="logo-infinix.png" alt="Infinix" loading="lazy"><span>Infinix</span></a><a class="btile" data-b="Huawei" href="#toolbar"><img src="logo-huawei.png" alt="Huawei" loading="lazy"><span>Huawei</span></a><a class="btile tx" data-b="Google" href="#toolbar" style="--c:#4285F4"><b>Google</b></a><a class="btile tx" data-b="Nothing" href="#toolbar" style="--c:#111111"><b>Nothing</b></a></div><div class="catbar" id="catbar"><a class="cblock" href="#t0"><b>اقتصادي</b><span>59 موديل</span></a><a class="cblock" href="#t1"><b>متوسط</b><span>38 موديل</span></a><a class="cblock" href="#t2"><b>فلاجشيب</b><span>36 موديل</span></a><button class="cblock" type="button" id="catgame"><b>ألعاب</b><span>17 موديل</span></button></div><section class="picker" id="picker">
+<h2>مساعد اختيار الجهاز</h2>
+<p class="meta">جاوب ٣ أسئلة، وهنقترح عليك ٣ أجهزة من الكتالوج نفسه مع سبب الاختيار.</p>
+<div class="pq"><span class="ql">الاستخدام</span><div class="opts" data-q="use"><button type="button" class="opt" data-v="photo">تصوير</button><button type="button" class="opt" data-v="game">ألعاب</button><button type="button" class="opt" data-v="work">شغل</button><button type="button" class="opt on" data-v="normal">استخدام عادي</button></div></div>
+<div class="pq"><span class="ql">أهم حاجة</span><div class="opts" data-q="pri"><button type="button" class="opt on" data-v="battery">بطارية</button><button type="button" class="opt" data-v="camera">كاميرا</button><button type="button" class="opt" data-v="screen">شاشة</button><button type="button" class="opt" data-v="perf">أداء</button><button type="button" class="opt" data-v="any">مش مهم</button></div></div>
+<div class="pq"><span class="ql">حجم الشاشة</span><div class="opts" data-q="size"><button type="button" class="opt" data-v="small">صغير</button><button type="button" class="opt on" data-v="mid">متوسط</button><button type="button" class="opt" data-v="large">كبير</button><button type="button" class="opt" data-v="any">أي حجم</button></div></div>
+<button type="button" class="pgo" id="pgo">اقترح ٣ أجهزة</button>
+<div class="pres" id="pres" hidden></div>
+</section>
 <div class="toolbar" id="toolbar">
 <div class="trow"><input id="q" type="search" placeholder="دوّر على موبايل: A37، Redmi، iPhone…" autocomplete="off">
 <select id="sort" aria-label="ترتيب"><option value="def">الترتيب الافتراضي</option><option value="name">الاسم (أ–ي)</option><option value="batt">بطارية أكبر</option><option value="ram">رام أكبر</option><option value="inch">شاشة أكبر</option></select></div>
@@ -1176,23 +1219,31 @@
  });
  document.getElementById('cshow').addEventListener('click',function(){
   if(sel.length<2){alert('اختار جهازين على الأقل');return}
-  var rows=[['الشركة',function(c){return c.getAttribute('data-brand')}],
-            ['الشاشة','الشاشة'],['المعالج','المعالج'],['البطارية','البطارية'],['الكاميرا','الكاميرا'],
-            ['الرام/التخزين',function(c){return c.querySelector('.meta').textContent}],
-            ['5G',function(c){return c.getAttribute('data-5g')==='1'?'يدعم':'لا'}]];
   var els=sel.map(function(id){return document.getElementById(id)});
-  var h='<thead><tr><th>المواصفة</th>'+els.map(function(c){return '<th>'+c.querySelector('h3').textContent+'</th>'}).join('')+'</tr></thead><tbody>';
-  rows.forEach(function(r){
-   h+='<tr><th scope="row">'+r[0]+'</th>';
-   els.forEach(function(c){
-    var val;
-    if(typeof r[1]==='function')val=r[1](c);
-    else{var dd=null;[].forEach.call(c.querySelectorAll('.specs div'),function(d){if(d.querySelector('dt').textContent===r[1])dd=d.querySelector('dd').textContent});val=dd||'—';}
-    h+='<td>'+val+'</td>';
-   });
-   h+='</tr>';
+  function specText(c,k){var v='';[].forEach.call(c.querySelectorAll('.specs div'),function(d){if(d.querySelector('dt').textContent===k)v=d.querySelector('dd').textContent.trim()});return v}
+  function camOf(c){var m=specText(c,'الكاميرا').match(/(\d+(?:\.\d+)?)\s*MP/);return m?parseFloat(m[1]):0}
+  function nm(c,k){return parseFloat(c.getAttribute('data-'+k))||0}
+  var defs=[
+   {l:'الشاشة',txt:function(c){return specText(c,'الشاشة')||'—'},val:function(c){return nm(c,'inch')}},
+   {l:'معدل التحديث',txt:function(c){return nm(c,'hz')+'Hz'},val:function(c){return nm(c,'hz')}},
+   {l:'البطارية',txt:function(c){return specText(c,'البطارية')||'—'},val:function(c){return nm(c,'batt')}},
+   {l:'الكاميرا',txt:function(c){return specText(c,'الكاميرا')||'—'},val:camOf},
+   {l:'الرام/التخزين',txt:function(c){return c.querySelector('.meta').textContent.trim()},val:function(c){return nm(c,'ram')}},
+   {l:'المعالج',txt:function(c){return specText(c,'المعالج')||'—'},val:null},
+   {l:'5G',txt:function(c){return c.getAttribute('data-5g')==='1'?'يدعم':'لا'},val:function(c){return nm(c,'5g')}}
+  ];
+  var head='<thead><tr><th>المواصفة</th>'+els.map(function(c){return '<th>'+c.querySelector('h3').textContent+'</th>'}).join('')+'</tr></thead>';
+  var rowsHtml='',same=[];
+  defs.forEach(function(d){
+   var txts=els.map(d.txt),allSame=txts.every(function(t){return t===txts[0]});
+   if(allSame){same.push(d.l+': '+txts[0]);return}
+   var bi=-1;
+   if(d.val){var mx=-1;els.forEach(function(c,ix){var v=d.val(c);if(v>mx){mx=v;bi=ix}});
+    var tied=els.filter(function(c){return d.val(c)===mx}).length;if(tied>1||mx<=0)bi=-1;}
+   rowsHtml+='<tr><th scope="row">'+d.l+'</th>'+els.map(function(c,ix){return '<td'+(ix===bi?' class="best"':'')+'>'+txts[ix]+(ix===bi?' <span class="tick">✔</span>':'')+'</td>'}).join('')+'</tr>';
   });
-  table.innerHTML=h+'</tbody>';wrap.hidden=false;
+  var sameHtml=same.length?'<tr class="samerow"><th scope="row">متطابق</th><td colspan="'+els.length+'">'+same.join(' · ')+'</td></tr>':'';
+  table.innerHTML=head+'<tbody>'+rowsHtml+sameHtml+'</tbody>';
   wrap.scrollIntoView({behavior:'smooth',block:'start'});
  });
  // site search
@@ -1219,4 +1270,72 @@ fc.textContent=c;fc.classList.toggle("on",c>0);}
 bt.addEventListener("click",function(){var o=tb.classList.toggle("fopen");bt.setAttribute("aria-expanded",o?"true":"false");});
 ["brands","quick"].forEach(function(id){var el=document.getElementById(id);if(el)el.addEventListener("click",function(){setTimeout(n,0);});});
 var s=document.getElementById("sort");if(s)s.addEventListener("change",function(){setTimeout(n,0);});
-n();})();</script></body></html>
+n();})();</script><script>(function(){
+var bb=document.getElementById("brandbar");
+if(bb)bb.addEventListener("click",function(e){var a=e.target.closest(".btile");if(!a)return;
+ var b=a.dataset.b,chips=document.querySelectorAll("#brands .chip"),hit=null;
+ chips.forEach(function(c){if(c.dataset.b===b)hit=c;});
+ if(hit){e.preventDefault();hit.click();document.getElementById("toolbar").scrollIntoView({behavior:"smooth",block:"start"});}});
+var g=document.getElementById("catgame");
+if(g)g.addEventListener("click",function(){
+ var brands=document.querySelectorAll("#brands .chip");brands.forEach(function(c){if(!c.dataset.b)c.click();});
+ var hz=null,ram=null;
+ document.querySelectorAll("#quick .chip").forEach(function(c){if(c.dataset.f==="hz")hz=c;if(c.dataset.f==="ram8")ram=c;});
+ [hz,ram].forEach(function(c){if(c&&!c.classList.contains("on"))c.click();});
+ document.getElementById("toolbar").scrollIntoView({behavior:"smooth",block:"start"});});
+})();</script><script>(function(){
+var pick=document.getElementById("picker");if(!pick)return;
+var ans={use:"normal",pri:"battery",size:"mid"};
+pick.addEventListener("click",function(e){
+ var b=e.target.closest(".opt");if(!b)return;
+ var box=b.closest(".opts");[].forEach.call(box.children,function(x){x.classList.remove("on")});
+ b.classList.add("on");ans[box.dataset.q]=b.dataset.v;});
+function tier(t){t=t.toLowerCase();
+ if(/snapdragon 8|dimensity 9|dimensity 8|tensor g/.test(t))return 5;
+ if(/snapdragon 7|dimensity 7|exynos 1/.test(t))return 4;
+ if(/snapdragon 6|helio g9|dimensity 6|unisoc t7/.test(t))return 3;
+ if(/snapdragon 4|helio g8|helio g7|unisoc t6|unisoc t5/.test(t))return 2;
+ return 3;}
+function specText(c,k){var v='';[].forEach.call(c.querySelectorAll(".specs div"),function(d){if(d.querySelector("dt").textContent===k)v=d.querySelector("dd").textContent.trim()});return v}
+function camOf(c){var m=specText(c,"الكاميرا").match(/(\d+(?:\.\d+)?)\s*MP/);return m?parseFloat(m[1]):0}
+function nm(c,k){return parseFloat(c.getAttribute("data-"+k))||0}
+function dev(c){return {el:c,id:c.id,name:c.querySelector("h3").textContent.trim(),brand:c.getAttribute("data-brand"),
+ inch:nm(c,"inch"),hz:nm(c,"hz"),batt:nm(c,"batt"),ram:nm(c,"ram"),g5:nm(c,"5g"),cam:camOf(c),
+ cpu:tier(specText(c,"المعالج"))}}
+var all=[].slice.call(document.querySelectorAll(".pcard")).map(dev);
+function sizeOk(inch){if(ans.size==="any")return true;if(ans.size==="small")return inch>0&&inch<=6.4;
+ if(ans.size==="mid")return inch>6.4&&inch<=6.75;return inch>6.75}
+function score(d){
+ var s=0;
+ if(ans.use==="photo")s+=d.cam*2.2+d.ram*.6;
+ else if(ans.use==="game")s+=d.hz/18+d.ram*1.2+d.cpu*3.5;
+ else if(ans.use==="work")s+=d.ram*1.4+d.batt/900+d.g5*3+d.cpu*1.6;
+ else s+=d.batt/700+d.ram*.8+d.cpu*.8;
+ if(ans.pri==="battery")s+=d.batt/320;
+ else if(ans.pri==="camera")s+=d.cam*1.8;
+ else if(ans.pri==="screen")s+=d.hz/22+d.inch*1.4;
+ else if(ans.pri==="perf")s+=d.cpu*4+d.ram*1.2+d.hz/30;
+ return s}
+function why(d,top){
+ function lead(f){var m=Math.max.apply(null,top.map(f));return f(d)===m&&top.filter(function(x){return f(x)===m}).length===1}
+ var s=[];
+ if(ans.pri==="camera"||ans.use==="photo"){
+  s.push("كاميرا "+d.cam+"MP"+(lead(function(x){return x.cam})?" (الأعلى في الترشيحات)":"")+"، مناسبة للصور اليومية");
+ }else if(ans.pri==="screen"||ans.use==="game"){
+  s.push("شاشة "+d.hz+"Hz"+(lead(function(x){return x.hz})?" (الأعلى في الترشيحات)":"")+"، مناسبة للألعاب والتمرير السريع");
+ }else if(ans.pri==="perf"){
+  s.push("أداء أعلى من المتوسط (رام "+d.ram+" جيجا"+(d.g5?" و5G":"")+")، بيستحمل تعدد المهام");
+ }else{
+  s.push("بطارية "+d.batt+"mAh"+(lead(function(x){return x.batt})?" (الأكبر في الترشيحات)":"")+"، بتكفي يوم شغل كامل");
+ }
+ if(d.inch)s.push("شاشة "+d.inch+" إنش");
+ return s.join("، ")}
+document.getElementById("pgo").addEventListener("click",function(){
+ var pool=all.filter(function(d){return sizeOk(d.inch)});
+ if(pool.length<3)pool=all.slice();
+ var top=pool.map(function(d){return {d:d,s:score(d)}}).sort(function(a,b){return b.s-a.s}).slice(0,3);
+ var box=document.getElementById("pres");
+ box.innerHTML=top.map(function(o){var d=o.d;
+  return '<div class="rc"><h3>'+d.name+'</h3><div class="sp">'+d.brand+'</div><p class="why">'+why(d,top.map(function(x){return x.d}))+'</p><a class="meta" href="#'+d.id+'">شوف الكارت</a></div>'}).join("");
+ box.hidden=false;box.scrollIntoView({behavior:"smooth",block:"center"});});
+})();</script></body></html>

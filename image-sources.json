@@ -58,5 +58,115 @@
   "pixels": "1600x1600",
   "retrieved": "2026-12-07",
   "note": "official product image from the manufacturer product page"
+ },
+ {
+  "file": "logo-samsung.png",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Samsung_old_logo_before_year_2015.svg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/6/61/Samsung_old_logo_before_year_2015.svg/250px-Samsung_old_logo_before_year_2015.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "commons_title": "File:Samsung Logo.svg",
+  "license": "Public domain",
+  "credit": "Samsung",
+  "retrieved": "2026-12-07",
+  "kind": "brand_logo",
+  "brand": "Samsung"
+ },
+ {
+  "file": "logo-apple.png",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Apple_logo_black.svg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/f/fa/Apple_logo_black.svg/250px-Apple_logo_black.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "commons_title": "File:Apple logo black.svg",
+  "license": "Public domain",
+  "credit": "<b>Original: </b> <a rel=\"nofollow\" class=\"external text\" href=\"https://robjanoff.com/\">Rob Janoff</a>",
+  "retrieved": "2026-12-07",
+  "kind": "brand_logo",
+  "brand": "Apple"
+ },
+ {
+  "file": "logo-xiaomi.png",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Xiaomi_logo_(2021-).svg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/a/ae/Xiaomi_logo_%282021-%29.svg/250px-Xiaomi_logo_%282021-%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "commons_title": "File:Xiaomi logo (2021-).svg",
+  "license": "Public domain",
+  "credit": "Xiaomi",
+  "retrieved": "2026-12-07",
+  "kind": "brand_logo",
+  "brand": "Xiaomi"
+ },
+ {
+  "file": "logo-oppo.png",
+  "source_page": "https://commons.wikimedia.org/wiki/File:OPPO_Logo.svg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/b8/OPPO_Logo.svg/250px-OPPO_Logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "commons_title": "File:OPPO Logo.svg",
+  "license": "Public domain",
+  "credit": "OPPO",
+  "retrieved": "2026-12-07",
+  "kind": "brand_logo",
+  "brand": "Oppo"
+ },
+ {
+  "file": "logo-realme.png",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Realme-realme-_logo_box-RGB-01.png",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/b/bc/Realme-realme-_logo_box-RGB-01.png/250px-Realme-realme-_logo_box-RGB-01.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "commons_title": "File:Realme-realme- logo box-RGB-01.png",
+  "license": "Public domain",
+  "credit": "realme",
+  "retrieved": "2026-12-07",
+  "kind": "brand_logo",
+  "brand": "Realme"
+ },
+ {
+  "file": "logo-vivo.png",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Vivo_(China)_logo.svg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/04/Vivo_%28China%29_logo.svg/250px-Vivo_%28China%29_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "commons_title": "File:Vivo (China) logo.svg",
+  "license": "Public domain",
+  "credit": "Vivo Mobile Communication Co., Ltd. (China)",
+  "retrieved": "2026-12-07",
+  "kind": "brand_logo",
+  "brand": "Vivo"
+ },
+ {
+  "file": "logo-tecno.png",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Tecno_Mobile_logo.svg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/5/5e/Tecno_Mobile_logo.svg/250px-Tecno_Mobile_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "commons_title": "File:Tecno Mobile logo.svg",
+  "license": "Public domain",
+  "credit": "Tecno Mobile",
+  "retrieved": "2026-12-07",
+  "kind": "brand_logo",
+  "brand": "Tecno"
+ },
+ {
+  "file": "logo-infinix.png",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Infinix_logo.svg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/e/e0/Infinix_logo.svg/250px-Infinix_logo.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "commons_title": "File:Infinix logo.svg",
+  "license": "Public domain",
+  "credit": "<a href=\"https://en.wikipedia.org/wiki/Infinix_Mobile\" class=\"extiw\" title=\"w:Infinix Mobile\">Infinix Mobile</a>",
+  "retrieved": "2026-12-07",
+  "kind": "brand_logo",
+  "brand": "Infinix"
+ },
+ {
+  "file": "logo-honor.png",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Honor_Logo_(2020).svg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/2/20/Honor_Logo_%282020%29.svg/250px-Honor_Logo_%282020%29.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "commons_title": "File:Honor Logo (2020).svg",
+  "license": "Public domain",
+  "credit": "HONOR",
+  "retrieved": "2026-12-07",
+  "kind": "brand_logo",
+  "brand": "Honor"
+ },
+ {
+  "file": "logo-huawei.png",
+  "source_page": "https://commons.wikimedia.org/wiki/File:Huawei_wordmark.svg",
+  "image_url": "https://thumb.wikimedia.org/wikipedia/commons/thumb/0/07/Huawei_wordmark.svg/250px-Huawei_wordmark.svg.png?utm_source=commons.wikimedia.org&utm_campaign=imageinfo&utm_content=thumbnail",
+  "commons_title": "File:Huawei wordmark.svg",
+  "license": "Public domain",
+  "credit": "<div style=\"display:inline-block;padding:0 3px;background-color:#CCF;color:var(--color-base-fixed, #202122);\">Original:<",
+  "retrieved": "2026-12-07",
+  "kind": "brand_logo",
+  "brand": "Huawei"
  }
 ]
