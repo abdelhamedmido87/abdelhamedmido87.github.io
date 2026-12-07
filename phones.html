@@ -17,6 +17,8 @@
 .cblock b{font-size:.95rem;font-weight:800}
 .cblock span{font-size:.72rem;color:var(--mut)}
 .cblock:hover,.cblock:focus-visible{background:#fff;border-color:var(--acc)}
+body.cmp-active{padding-bottom:92px}
+@media(max-width:600px){body.cmp-active{padding-bottom:110px}}
 @media(max-width:900px) and (min-width:601px){.brandbar{grid-template-columns:repeat(4,1fr)}}
 @media(max-width:600px){.brandbar{grid-template-columns:repeat(3,1fr);gap:6px}.btile{height:66px;font-size:.68rem}.catbar{grid-template-columns:repeat(2,1fr)}}
 @media(min-width:1000px){.cards{grid-template-columns:repeat(4,1fr);gap:12px}.pcard .ph{height:240px}.pcard .ph.empty{height:170px}}
@@ -1146,10 +1148,10 @@
 <p>الموقع بيكتبه فريق صغير بيعتمد على صفحات الشركات المصنّعة وجداول المواصفات المنشورة، مش على تجارب مدفوعة. كل موديل بنحط جنبه مصدر المواصفات لو المصدر الرسمي متاح، وبنتحقق من الأرقام (الشاشة، المعالج، البطارية، الكاميرا) على صفحة الشركة قبل النشر.</p>
 <p>مفيش أسعار ولا مخزون على الموقع، ومفيش محتوى منقول من المتاجر. لو لقيت رقم غلط، <a href="contact.html">كلّمنا</a> وبنصححه.</p>
 <p class="meta">آخر تحديث للصفحة: 7 ديسمبر 2026 · <a href="methodology.html">طريقة العمل والمصادر</a> · <a href="about.html">عن الموقع</a> · <a href="credits.html">مصادر الصور</a></p></section>
-</main>
-<footer><p>المواصفات منقولة من صفحات الشركات المصنّعة وجداول المنتجات وقد تتغير، راجع صفحة المنتج قبل الشراء.</p><p><a href="affiliate-disclosure.html">إفصاح الروابط</a> · <a href="privacy.html">الخصوصية</a> · <a href="credits.html">مصادر الصور</a> · <a href="contact.html">تواصل معنا</a> · <a href="methodology.html">طريقتنا ومصادرنا</a></p><p>© 2026 تك بالجنيه</p></footer>
 <div class="cbar" id="cbar" hidden><span id="cbinfo">0</span><button id="cshow" class="cbtn">قارن</button><button id="cclear" class="cbtn ghost">مسح</button></div>
 <section class="cmpwrap" id="cmpwrap" hidden><h2>مقارنة</h2><div class="cmpscroll"><table id="cmptable"></table></div><p class="meta">المواصفات من صفحات الشركات المصنّعة. اختار لحد 3 أجهزة.</p></section>
+</main>
+<footer><p>المواصفات منقولة من صفحات الشركات المصنّعة وجداول المنتجات وقد تتغير، راجع صفحة المنتج قبل الشراء.</p><p><a href="affiliate-disclosure.html">إفصاح الروابط</a> · <a href="privacy.html">الخصوصية</a> · <a href="credits.html">مصادر الصور</a> · <a href="contact.html">تواصل معنا</a> · <a href="methodology.html">طريقتنا ومصادرنا</a></p><p>© 2026 تك بالجنيه</p></footer>
 <script>
 (function(){
  var cards=[].slice.call(document.querySelectorAll('.pcard'));
@@ -1209,13 +1211,13 @@
   var v=e.target.value;
   if(e.target.checked){if(sel.indexOf(v)<0)sel.push(v);if(sel.length>3){e.target.checked=false;sel=sel.filter(function(x){return x!==v});alert('لحد 3 أجهزة في المقارنة');}}
   else sel=sel.filter(function(x){return x!==v});
-  info.textContent=sel.length?sel.length+' أجهزة مختارة':'';
+  info.textContent=sel.length?sel.length+' أجهزة مختارة':'';document.body.classList.toggle('cmp-active',sel.length>0);
   bar.hidden=sel.length===0;
   if(sel.length<2)wrap.hidden=true;
  });
  document.getElementById('cclear').addEventListener('click',function(){
   sel=[];[].forEach.call(document.querySelectorAll('.cbx'),function(c){c.checked=false});
-  bar.hidden=true;wrap.hidden=true;
+  bar.hidden=true;wrap.hidden=true;document.body.classList.remove('cmp-active');
  });
  document.getElementById('cshow').addEventListener('click',function(){
   if(sel.length<2){alert('اختار جهازين على الأقل');return}
@@ -1224,12 +1226,11 @@
   function camOf(c){var m=specText(c,'الكاميرا').match(/(\d+(?:\.\d+)?)\s*MP/);return m?parseFloat(m[1]):0}
   function nm(c,k){return parseFloat(c.getAttribute('data-'+k))||0}
   var defs=[
-   {l:'الشاشة',txt:function(c){return specText(c,'الشاشة')||'—'},val:function(c){return nm(c,'inch')}},
-   {l:'معدل التحديث',txt:function(c){return nm(c,'hz')+'Hz'},val:function(c){return nm(c,'hz')}},
+   {l:'الشاشة',txt:function(c){return specText(c,'الشاشة')||'—'},val:function(c){return nm(c,'inch')*10+nm(c,'hz')/30}},
    {l:'البطارية',txt:function(c){return specText(c,'البطارية')||'—'},val:function(c){return nm(c,'batt')}},
    {l:'الكاميرا',txt:function(c){return specText(c,'الكاميرا')||'—'},val:camOf},
-   {l:'الرام/التخزين',txt:function(c){return c.querySelector('.meta').textContent.trim()},val:function(c){return nm(c,'ram')}},
-   {l:'المعالج',txt:function(c){return specText(c,'المعالج')||'—'},val:null},
+   {l:'الرام/التخزين',txt:function(c){return (c.querySelector('.meta').textContent.split('·').pop()||'').trim()},val:function(c){return nm(c,'ram')}},
+   {l:'المعالج',txt:function(c){return specText(c,'المعالج')||'—'},val:function(c){var t=(specText(c,'المعالج')||'').toLowerCase();if(/snapdragon 8|dimensity 9|dimensity 8|tensor g/.test(t))return 5;if(/snapdragon 7|dimensity 7|exynos 1/.test(t))return 4;if(/snapdragon 6|helio g9|dimensity 6|unisoc t7/.test(t))return 3;if(/snapdragon 4|helio g8|helio g7|unisoc t6|unisoc t5/.test(t))return 2;return 0}},
    {l:'5G',txt:function(c){return c.getAttribute('data-5g')==='1'?'يدعم':'لا'},val:function(c){return nm(c,'5g')}}
   ];
   var head='<thead><tr><th>المواصفة</th>'+els.map(function(c){return '<th>'+c.querySelector('h3').textContent+'</th>'}).join('')+'</tr></thead>';
@@ -1237,10 +1238,11 @@
   defs.forEach(function(d){
    var txts=els.map(d.txt),allSame=txts.every(function(t){return t===txts[0]});
    if(allSame){same.push(d.l+': '+txts[0]);return}
-   var bi=-1;
-   if(d.val){var mx=-1;els.forEach(function(c,ix){var v=d.val(c);if(v>mx){mx=v;bi=ix}});
-    var tied=els.filter(function(c){return d.val(c)===mx}).length;if(tied>1||mx<=0)bi=-1;}
-   rowsHtml+='<tr><th scope="row">'+d.l+'</th>'+els.map(function(c,ix){return '<td'+(ix===bi?' class="best"':'')+'>'+txts[ix]+(ix===bi?' <span class="tick">✔</span>':'')+'</td>'}).join('')+'</tr>';
+   var mx=-1,bestSet=[];
+   if(d.val){els.forEach(function(c){var v=d.val(c);if(v>mx)mx=v});
+    if(mx>0)els.forEach(function(c,ix){if(d.val(c)===mx)bestSet.push(ix)});
+    if(bestSet.length===els.length)bestSet=[];}
+   rowsHtml+='<tr><th scope="row">'+d.l+'</th>'+els.map(function(c,ix){var isB=bestSet.indexOf(ix)>-1;return '<td'+(isB?' class="best"':'')+'>'+txts[ix]+(isB?' <span class="tick">✔</span>':'')+'</td>'}).join('')+'</tr>';
   });
   var sameHtml=same.length?'<tr class="samerow"><th scope="row">متطابق</th><td colspan="'+els.length+'">'+same.join(' · ')+'</td></tr>':'';
   table.innerHTML=head+'<tbody>'+rowsHtml+sameHtml+'</tbody>';wrap.hidden=false;
