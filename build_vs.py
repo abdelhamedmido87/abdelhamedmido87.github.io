@@ -148,6 +148,9 @@ for a,b in chosen:
     body+='<p><a href="phones.html#%s">كارت %s في الكتالوج</a> · <a href="phones.html#%s">كارت %s</a> · <a href="phones.html">المقارنة الكاملة لكل الموبايلات</a></p>\n'%(
         a['id'],html.escape(dn(a)),b['id'],html.escape(dn(b)))
     body+='</main>\n'
+    for nm in (dn(a),dn(b)):
+        e=html.escape(nm)
+        body=body.replace(e,'<bdi>'+e+'</bdi>')
     page=head.replace('<title>كتالوج الموبايلات في مصر | تك بالجنيه</title>','<title>%s</title>'%html.escape(title))
     page=re.sub(r'<meta name="description" content="[^"]*">','<meta name="description" content="%s">'%html.escape(desc),page,count=1)
     page=re.sub(r'<meta property="og:title" content="[^"]*">','<meta property="og:title" content="%s">'%html.escape(title),page,count=1)
