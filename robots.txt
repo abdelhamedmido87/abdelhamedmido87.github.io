@@ -2,4 +2,5 @@ User-agent: *
 Allow: /
 
 Sitemap: https://abdelhamedmido87.github.io/sitemap.xml
+Sitemap: https://abdelhamedmido87.github.io/sitemap-tech.xml
 Sitemap: https://abdelhamedmido87.github.io/hikayat-summaries/sitemap.xml
