@@ -360,5 +360,105 @@
   "license": "official manufacturer product image",
   "credit": "Samsung",
   "kind": "product"
+ },
+ {
+  "file": "img-official-samsung-a36.png",
+  "model": "Galaxy A36 5G",
+  "brand": "Samsung",
+  "source_page": "https://www.samsung.com/eg/smartphones/galaxy-a/galaxy-a36-5g-awesome-black-256gb-sm-a366bzkvmea/",
+  "image_url": "https://images.samsung.com/is/image/samsung/p6pim/eg/sm-a366bzkvmea/gallery/eg-galaxy-a36-5g-sm-a366-sm-a366bzkvmea-thumb-545652883?$800_800_PNG$",
+  "pixels": "800x800",
+  "retrieved": "2026-12-13",
+  "note": "official product render; only the selected model, with product framing normalised where transparent"
+ },
+ {
+  "file": "img-official-samsung-fold8.png",
+  "model": "Galaxy Z Fold8",
+  "brand": "Samsung",
+  "source_page": "https://www.samsung.com/eg/smartphones/galaxy-z-fold8/buy/",
+  "image_url": "https://images.samsung.com/is/image/samsung/p6pim/eg/sm-f971blvbegy/gallery/eg-galaxy-z-fold8-f971-sm-f971blvbegy-555073683?$800_800_PNG$",
+  "pixels": "800x800",
+  "retrieved": "2026-12-13",
+  "note": "official product render; only the selected model, with product framing normalised where transparent"
+ },
+ {
+  "file": "img-official-samsung-fold8u.png",
+  "model": "Galaxy Z Fold8 Ultra",
+  "brand": "Samsung",
+  "source_page": "https://www.samsung.com/eg/smartphones/galaxy-z-fold8-ultra/buy",
+  "image_url": "https://images.samsung.com/is/image/samsung/p6pim/eg/sm-f976bzkbegy/gallery/eg-galaxy-z-fold8-ultra-f976-sm-f976bzkbegy-555084903?$800_800_PNG$",
+  "pixels": "800x800",
+  "retrieved": "2026-12-13",
+  "note": "official product render; only the selected model, with product framing normalised where transparent"
+ },
+ {
+  "file": "img-official-samsung-s25.png",
+  "model": "Galaxy S25",
+  "brand": "Samsung",
+  "source_page": "https://www.samsung.com/eg/smartphones/galaxy-s25/buy/",
+  "image_url": "https://images.samsung.com/is/image/samsung/p6pim/eg/2501/gallery/eg-galaxy-s25-s931-sm-s931bdbomea-544655342?$800_800_PNG$",
+  "pixels": "800x800",
+  "retrieved": "2026-12-13",
+  "note": "official product render; only the selected model, with product framing normalised where transparent"
+ },
+ {
+  "file": "img-official-xiaomi-poco.png",
+  "model": "POCO F7",
+  "brand": "Xiaomi",
+  "source_page": "https://www.mi.com/global/product/poco-f7/specs/",
+  "image_url": "https://i02.appmifile.com/912_operatorx_operatorx_xm/19/06/2025/bc2e40437ae6f181bfde7b662c867a57.jpg",
+  "pixels": "800x800",
+  "retrieved": "2026-12-13",
+  "note": "official product render; only the selected model, with product framing normalised where transparent"
+ },
+ {
+  "file": "img-official-xiaomi-r15p.png",
+  "model": "Redmi Note 15 Pro+ 5G",
+  "brand": "Xiaomi",
+  "source_page": "https://www.mi.com/global/product/redmi-note-15-pro-plus-5g/specs/",
+  "image_url": "https://i02.appmifile.com/969_operatorx_operatorx_opx/08/01/2026/846cf46d605a9cee32cea412b301da00.png",
+  "pixels": "800x800",
+  "retrieved": "2026-12-13",
+  "note": "official product render; only the selected model, with product framing normalised where transparent"
+ },
+ {
+  "file": "img-official-xiaomi-r14p.png",
+  "model": "Redmi Note 14 Pro+ 5G",
+  "brand": "Xiaomi",
+  "source_page": "https://www.mi.com/global/product/redmi-note-14-pro-plus-5g/specs/",
+  "image_url": "https://i02.appmifile.com/212_operatorx_operatorx_opx/02/04/2025/8b179305518a376ee1ca5cdc22b5b554.png",
+  "pixels": "800x800",
+  "retrieved": "2026-12-13",
+  "note": "official product render; only the selected model, with product framing normalised where transparent"
+ },
+ {
+  "file": "img-official-samsung-a16sa.png",
+  "model": "Galaxy A16",
+  "brand": "Samsung",
+  "source_page": "https://www.samsung.com/sa_en/smartphones/galaxy-a/galaxy-a16-black-128gb-sm-a165fzkdmea/",
+  "image_url": "https://images.samsung.com/is/image/samsung/p6pim/sa_en/sm-a165fzkdmea/gallery/sa-en-galaxy-a16-sm-a165-sm-a165fzkdmea-thumb-544203643?$800_800_PNG$",
+  "pixels": "800x800",
+  "retrieved": "2026-12-13",
+  "note": "official product render; only the selected model, with product framing normalised where transparent"
+ },
+ {
+  "file": "img-official-samsung-s26af.png",
+  "model": "Galaxy S26 Plus",
+  "brand": "Samsung",
+  "source_page": "https://www.samsung.com/africa_en/smartphones/galaxy-s/galaxy-s26-plus-white-256gb-sm-s947bzwiafb/",
+  "image_url": "https://images.samsung.com/is/image/samsung/p6pim/africa_en/sm-s947bzwiafb/gallery/africa-en-galaxy-s26-plus-s947-sm-s947bzwiafb-551436000?$800_800_PNG$",
+  "pixels": "800x800",
+  "retrieved": "2026-12-13",
+  "note": "official product render; only the selected model, with product framing normalised where transparent"
+ },
+ {
+  "file": "img-official-xiaomi-x7pro.png",
+  "model": "POCO X7 Pro",
+  "brand": "Xiaomi",
+  "source_page": "https://www.mi.com/global/product/poco-x7-pro/specs/",
+  "image_url": "https://i02.appmifile.com/251_operatorx_operatorx_opx/09/01/2025/d7110ed0232cacb6c01be82fc953bd49.png",
+  "pixels": "800x800",
+  "retrieved": "2026-12-13",
+  "note": "official product render; only the selected model, with product framing normalised where transparent"
  }
 ]
