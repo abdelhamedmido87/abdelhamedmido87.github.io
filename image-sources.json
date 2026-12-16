@@ -460,5 +460,35 @@
   "pixels": "800x800",
   "retrieved": "2026-12-13",
   "note": "official product render; only the selected model, with product framing normalised where transparent"
+ },
+ {
+   "file": "img-official-xiaomi-r15p.webp",
+   "model": "Redmi Note 15 Pro+ 5G",
+   "brand": "Xiaomi",
+   "source_page": "https://www.mi.com/global/product/redmi-note-15-pro-plus-5g/specs/",
+   "image_url": "https://i02.appmifile.com/969_operatorx_operatorx_opx/08/01/2026/846cf46d605a9cee32cea412b301da00.png",
+   "pixels": "640x640",
+   "retrieved": "2026-12-13",
+   "note": "WebP delivery copy of img-official-xiaomi-r15p.png; same official product render and crop, downsampled with transparency preserved; original PNG retained as fallback."
+ },
+ {
+   "file": "img-official-xiaomi-x7pro.webp",
+   "model": "POCO X7 Pro",
+   "brand": "Xiaomi",
+   "source_page": "https://www.mi.com/global/product/poco-x7-pro/specs/",
+   "image_url": "https://i02.appmifile.com/251_operatorx_operatorx_opx/09/01/2025/d7110ed0232cacb6c01be82fc953bd49.png",
+   "pixels": "640x640",
+   "retrieved": "2026-12-13",
+   "note": "WebP delivery copy of img-official-xiaomi-x7pro.png; same official product render and crop, downsampled with transparency preserved; original PNG retained as fallback."
+ },
+ {
+   "file": "img-official-xiaomi-r14p.webp",
+   "model": "Redmi Note 14 Pro+ 5G",
+   "brand": "Xiaomi",
+   "source_page": "https://www.mi.com/global/product/redmi-note-14-pro-plus-5g/specs/",
+   "image_url": "https://i02.appmifile.com/212_operatorx_operatorx_opx/02/04/2025/8b179305518a376ee1ca5cdc22b5b554.png",
+   "pixels": "640x640",
+   "retrieved": "2026-12-13",
+   "note": "WebP delivery copy of img-official-xiaomi-r14p.png; same official product render and crop, downsampled with transparency preserved; original PNG retained as fallback."
  }
 ]
